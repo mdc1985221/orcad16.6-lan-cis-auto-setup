@@ -1,0 +1,4 @@
+interface:
+  display_name: "ORCAD16.6 局域网CIS库一键配置"
+  short_description: "自动接入局域网共享元件库，配置本机32位ODBC与INI并检查连接结果"
+  default_prompt: "使用 $orcad166-lan-cis 读取本地站点配置，自动为这台电脑配置并验收OrCAD16.6局域网CIS库。"

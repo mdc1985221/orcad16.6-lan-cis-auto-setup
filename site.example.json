@@ -1,0 +1,14 @@
+{
+  "SharedRoot": "\\\\fileserver.example.invalid\\component-library",
+  "Dsn": "COMPONENT_LIBRARY",
+  "DbcRelativePath": "CIS_LIB\\library.dbc",
+  "DatabaseRelativePath": "CIS_LIB\\library.mdb",
+  "SchematicRelativePath": "SCH_LIB",
+  "FootprintRelativePaths": [
+    "PCB_LIB\\PACKAGES",
+    "PCB_LIB\\PADSTACK"
+  ],
+  "DatasheetRelativePath": "DATASHEETS",
+  "DriveLetter": "G",
+  "NoMapDrive": false
+}

@@ -1,0 +1,24 @@
+# Site-specific values and local reports must not enter the public repository.
+site.local.json
+site.*.local.json
+*.local.ps1
+CIS-Setup-Reports/
+validation-output/
+private/
+*.log
+*.bak*
+*.before
+*.clixml
+*.mdb
+*.ldb
+*.accdb
+*.laccdb
+*.dbc
+*.olb
+*.psm
+*.pad
+*.zip
+CIS-audit.json
+verification.txt
+plan.json
+__pycache__/
